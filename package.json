@@ -1,7 +1,6 @@
 {
   "name": "@compliancebanner/widget",
   "version": "0.1.0",
-  "private": true,
   "description": "Load the ComplianceBanner cookie and accessibility widget from the hosted CDN",
   "type": "module",
   "main": "./src/index.js",
@@ -24,5 +23,16 @@
     "LICENSE",
     "README.md"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/compliancebanner/widget.git"
+  },
+  "bugs": {
+    "url": "https://github.com/compliancebanner/widget/issues"
+  },
+  "homepage": "https://github.com/compliancebanner/widget#readme",
+  "publishConfig": {
+    "access": "public"
+  }
 }
