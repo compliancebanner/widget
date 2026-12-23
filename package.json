@@ -1,0 +1,28 @@
+{
+  "name": "@compliancebanner/widget",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Load the ComplianceBanner cookie and accessibility widget from the hosted CDN",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./constants": "./src/constants.js"
+  },
+  "types": "./src/index.d.ts",
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "license": "MIT"
+}
